@@ -5,7 +5,7 @@
 3. https://networkx.github.io/
 4. Neo4J Yelp: https://sandbox.neo4j.com/?usecase=yelp (edited) 
 
-*Recommendation System
+* Recommendation System
 ***
 1. https://developers.google.com/machine-learning/recommendation
 2. [Deep Learning on Knowledge Graph for Recommender System: A Survey](https://arxiv.org/pdf/1905.07854.pdf)
